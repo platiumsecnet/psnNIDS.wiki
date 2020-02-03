@@ -4,7 +4,7 @@ Network Security Monitoring (NSM) is, put simply, monitoring your network for se
 Many assume NSM is a solution they can buy to fill a gap; purchase and deploy solution XYZ and problem solved. The belief that you can buy an NSM denies the fact that the most important word in the NSM acronym is “M” for Monitoring. Data can be collected and analyzed, but not all malicious activity looks malicious at first glance. While automation and correlation can enhance intelligence and assist in the process of sorting through false positives and malicious indicators, there is no replacement for human intelligence and awareness. I don’t want to disillusion you. psnIDS isn’t a silver bullet that you can setup, walk away from and feel safe. Nothing is and if that’s what you’re looking for you’ll never find it. psnIDS will provide visibility into your network traffic and context around alerts and anomalous events, but it requires a commitment from you the administrator or analyst to review alerts, monitor the network activity, and most importantly, have a willingness, passion and desire to learn.
 
 **Core Components**<br>
-Security Onion seamlessly weaves together three core functions:
+psnIDS seamlessly weaves together three core functions:
 - full packet capture at very high speed;
 - network-based and host-based intrusion detection systems (NIDS and HIDS, respectively);
 - and powerful analysis tools.
